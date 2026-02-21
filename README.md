@@ -225,15 +225,6 @@ This ensures **intelligent escalation without spam**.
 
 ---
 
-## 🔒 Security Notes
-
-* Never commit `.env` file
-* Use App Password for Gmail
-* Do not expose API keys
-* Validate uploaded files in production
-
----
-
 ## 🚀 Future Enhancements
 
 * 📊 Risk visualization charts
